@@ -1,0 +1,96 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f7f9fb;
+  margin: 0;
+  padding: 0;
+}
+
+h1 {
+  text-align: center;
+  color: #2d3436;
+  margin-top: 20px;
+}
+
+.stats-bar {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin: 20px 0;
+  font-size: 1.1em;
+  color: #555;
+}
+
+.stat {
+  background: #fff;
+  border-radius: 10px;
+  padding: 15px 25px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.table-container {
+  max-width: 900px;
+  margin: auto;
+  background: #fff;
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+.folder {
+  background: #dfe6e9;
+  border-radius: 10px;
+  padding: 10px;
+  margin: 10px 0;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: background 0.3s;
+}
+
+.folder:hover {
+  background: #b2bec3;
+}
+
+.folder i {
+  color: #0984e3;
+}
+
+.subcontent {
+  display: none;
+  margin-left: 30px;
+  transition: all 0.3s ease-in-out;
+}
+
+.saison, .episode {
+  background: #f1f2f6;
+  border-radius: 8px;
+  padding: 10px;
+  margin: 5px 0;
+}
+
+.btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  margin: 0 5px;
+  transition: transform 0.2s;
+}
+
+.btn:hover {
+  transform: scale(1.1);
+}
+
+.vu {
+  color: #27ae60;
+  font-weight: bold;
+}
+
+.non-vu {
+  color: #d63031;
+  font-weight: bold;
+}
+
+form {
+  display: inline;
+}
